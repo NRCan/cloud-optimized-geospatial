@@ -1,7 +1,7 @@
 name: Pages
 on:
   push:
-    branches: [update-tranform-info]
+    branches: [main]
 
 jobs:
   build:
