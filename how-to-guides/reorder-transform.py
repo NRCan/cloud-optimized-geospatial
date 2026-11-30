@@ -1,5 +1,5 @@
 """
-# (FIXED) Re-Order the STAC proj:Transform
+# FIXED - Re-Order the STAC proj:Transform
 
 !!! INFO
     
