@@ -1,8 +1,9 @@
 """
-# Re-Order the STAC proj:Transform
+# (DEPRECATED) Re-Order the STAC proj:Transform
 
-!!! 
-    This issue has been fixed in the stac_version 1.1.0 of the ccmeo datacube catalog. 
+!!! INFO
+    
+    This issue has been fixed in the "stac_version": "1.1.0" of the ccmeo datacube catalog in place since December 2026. 
     proj:transform is now in rasterio format has defined in the [STAC documentation](https://github.com/stac-extensions/projection?tab=readme-ov-file#projtransform)
 
 This is a known issue in the STAC metadata. Will be fixed in the future. 
